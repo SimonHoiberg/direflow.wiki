@@ -1,1 +1,1 @@
-[![](https://drive.google.com/uc?export=view&id=13T-Q_CMHePoXlOVXtNm6lOABQRVLShj8)](https://drive.google.com/uc?export=view&id=13T-Q_CMHePoXlOVXtNm6lOABQRVLShj8)
+[![](https://silind-s3.s3.eu-west-2.amazonaws.com/sigmetic/sigmetic-email-sig.png)](https://silind-s3.s3.eu-west-2.amazonaws.com/sigmetic/sigmetic-email-sig.png)
